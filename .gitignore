@@ -1,0 +1,21 @@
+
+# Gmail security files
+credentials.json
+token.json
+token_backup.json
+
+# Private email data
+email_history.json
+security_alerts.json
+
+# Python environment
+venv/
+venv312/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Temporary files
+*.log
